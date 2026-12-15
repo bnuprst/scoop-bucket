@@ -1,16 +1,16 @@
 {
-    "version": "0.4.1",
+    "version": "0.4.2",
     "description": "Lightweight WYSIWYG Markdown and Zettelkasten editor",
     "homepage": "https://github.com/bnuprst/Bergamot",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bnuprst/Bergamot/releases/download/v0.4.1/bergamot-windows-amd64.zip",
-            "hash": "9e4588894353cd3cdd7eb85bcecfd4798eb890b7d023f6c4b903c685907d8061"
+            "url": "https://github.com/bnuprst/Bergamot/releases/download/v0.4.2/bergamot-windows-amd64.zip",
+            "hash": "fb1070820327e3f738f49a9d9b2ff94437a03eca4f6646d2403d908d5577dfd3"
         },
         "arm64": {
-            "url": "https://github.com/bnuprst/Bergamot/releases/download/v0.4.1/bergamot-windows-arm64.zip",
-            "hash": "6763d508de620f8c1344dcafa9f5d2322b435ac9e9280bf53f8a6c9e5b026013"
+            "url": "https://github.com/bnuprst/Bergamot/releases/download/v0.4.2/bergamot-windows-arm64.zip",
+            "hash": "e466931f91e69114bbf7fce360b45705a51783e898fcaf3c707f199d3994742e"
         }
     },
     "bin": "bergamot.exe",
